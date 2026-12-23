@@ -66,3 +66,14 @@ Reads only. No skill writes to any of these.
 - On Enterprise workspaces, third-party MCP clients must be enabled under Settings, Security, Privacy and security before anyone can sign in from Claude.
 - The server acts with the signed-in person's own Lovable permissions. It cannot reach a workspace they are not a member of.
 - To keep publishing behind a human, leave `deploy_project` on "ask" in Claude's connector settings. Every skill already asks; the setting makes it enforced.
+
+### Additional Read-Only & Database Tools Documented in `CLAUDE.md`
+
+| Tool | Behavior |
+| :--- | :--- |
+| `enable_database` | Provisions a Lovable Cloud Postgres database (one-time per project). |
+| `get_database_status` | Checks provisioning status of a project's Postgres database. |
+| `list_projects` | Lists projects in the user's workspaces (read-only). |
+| `list_edits` | Lists edit history for a project (read-only). |
+| `list_workspaces` | Lists workspaces the user belongs to (read-only). |
+| `get_workspace_knowledge` | Reads workspace-level knowledge (read-only). |

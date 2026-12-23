@@ -200,7 +200,7 @@ ChatGPT: add the URL directly, no client ID needed.
 - **Agent interaction**: send messages to a project's AI agent and retrieve responses
 - **Code inspection**: diffs, file tree, file contents, edit history
 - **Knowledge**: read and write project and workspace AI instructions
-- **Cloud database**: enable a Postgres database, check status, run SQL, get connection info
+- **Cloud database**: enable a Postgres database, check status, run SQL
 - **Connectors and MCP servers**: list, add and remove external integrations
 - **Templates and libraries**: browse template and library projects
 - **Analytics**: historical and real-time project traffic
